@@ -1,0 +1,18 @@
+CLASS: Contact
+RESPONSIBILITIES                          | COLLABORATORS
+------------------------------------------|---------------
+Knows its name, phone, email, and group   |
+Can display itself as a string            |
+Can check if it belongs to a group        |
+
+
+CLASS: AddressBook
+RESPONSIBILITIES                          | COLLABORATORS
+------------------------------------------|---------------
+Knows the address book name               |
+Tracks the list of contacts               | Contact
+Can add a contact                         | Contact
+Can search for a contact by name          | Contact
+Can list contacts in a group              | Contact
+Can count how many contacts               | Contact
+Can display the whole address book        | Contact
